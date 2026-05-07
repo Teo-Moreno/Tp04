@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Solicitud de Préstamo";
+}
+
+<h2>Solicitud de Préstamo Personal</h2>
+
+<form method="post" action="/Home/Resultado">
+    <h3>Datos personales</h3>
+    <label>Nombre completo</label>
+    <input type="text" name="nombreCompleto" />
+    <label>Edad</label>
+    <input type="number" name="edad" />
+    <label>DNI</label>
+    <input type="number" name="dni" />
+
+    <h3>Situación laboral</h3>
+    <label>¿Actualmente trabaja?</label>
+    <input type="radio" name="trabaja" value="true" /> Sí
+    <input type="radio" name="trabaja" value="false" /> No
+    <label>Tipo de empleo</label>
+    <select name="tipoEmpleo">
+        <option value="Relacion de dependencia">Relación de dependencia</option>
+        <option value="Monotributista">Monotributista</option>
+        <option value="Autonomo">Autónomo</option>
+        <option value="Desempleado">Desempleado</option>
+    </select>
+
+    <h3>Información económica</h3>
+    <label>Ingreso mensual</label>
+    <input type="number" name="ingresoMensual" />
+    <label>¿Posee otras deudas?</label>
+    <input type="radio" name="tieneDeudas" value="true" /> Sí
+    <input type="radio" name="tieneDeudas" value="false" /> No
+    <label>Seleccione cuáles</label>
+    <input type="checkbox" name="deudaTarjetaCredito" value="true" /> Tarjeta de crédito
+    <input type="checkbox" name="deudaPrestamoBancario" value="true" /> Préstamo bancario
+    <input type="checkbox" name="deudaPrestamoInformal" value="true" /> Préstamo informal
+
+
+    <h3>Condiciones del préstamo</h3>
+    <label>Monto solicitado</label>
+    <input type="number" name="montoSolicitado" />
+
+    <label>Plazo de devolución</label>
+    <select name="plazoDevolucion">
+        <option value="6">6 meses</option>
+        <option value="12">12 meses</option>
+        <option value="24">24 meses</option>
+    </select>
+
+
+    <h3>Confirmación</h3>
+    <input type="checkbox" name="aceptaTerminos" value="true" /> Acepta términos y condiciones
+    <br />
+    <button type="submit">Enviar solicitud</button>
+</form>
